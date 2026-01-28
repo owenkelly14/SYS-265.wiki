@@ -114,8 +114,7 @@ To manually restart, disable SNMP, save, then re-enable and save again.</p>
 snmpwalk -v2c -c SYS265 fw01
 </span></span></code></div></div></pre>
 <hr data-start="2630" data-end="2633">
-<h3 data-start="2635" data-end="2656"><strong data-start="2639" data-end="2656">Deliverable 1</strong></h3>
-<p data-start="2657" data-end="2733">Screenshot showing SNMP output from <code data-start="2693" data-end="2699">fw01</code>, including hostname verification.</p>
+<h3 data-start="2635" data-end="2656"><strong data-start="2639" data-end="2656">
 <hr data-start="2735" data-end="2738">
 <h2 data-start="2740" data-end="2779">Install and Configure SNMPD on web01</h2>
 <h3 data-start="2781" data-end="2804">Install SNMP Server</h3>
@@ -150,8 +149,7 @@ snmpwalk -v2c -c SYS265 fw01
 <pre class="overflow-visible! px-0!" data-start="3575" data-end="3616"><div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary"><div class="sticky top-[calc(--spacing(9)+var(--header-height))] @w-xl/main:top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-bash"><span><span>snmpwalk -v2c -c SYS265 web01
 </span></span></code></div></div></pre>
 <hr data-start="3618" data-end="3621">
-<h3 data-start="3623" data-end="3644"><strong data-start="3627" data-end="3644">Deliverable 2</strong></h3>
-<p data-start="3645" data-end="3695">Output of the SNMP query from <code data-start="3675" data-end="3683">nmon01</code> to <code data-start="3687" data-end="3694">web01</code>.</p>
+<h3 data-start="3623" data-end="3644"><strong data-start="3627" data-end="3644">
 <hr data-start="3697" data-end="3700">
 <h2 data-start="3702" data-end="3733">Install SNMP Service on AD01</h2>
 <h3 data-start="3735" data-end="3773">Using Server Manager (from MGMT01)</h3>
@@ -237,8 +235,7 @@ snmpwalk -v2c -c SYS265 fw01
 </span></span></code></div></div></pre>
 <p data-start="4715" data-end="4737">(11843 lines returned)</p>
 <hr data-start="4739" data-end="4742">
-<h3 data-start="4744" data-end="4765"><strong data-start="4748" data-end="4765">Deliverable 3</strong></h3>
-<p data-start="4766" data-end="4812">Output showing SNMP system values from <code data-start="4805" data-end="4811">ad01</code>.</p>
+<h3 data-start="4744" data-end="4765"><strong data-start="4748" data-end="4765">
 <hr data-start="4814" data-end="4817">
 <h2 data-start="4819" data-end="4871">Capture SNMP Traffic (Cleartext Community String)</h2>
 <h3 data-start="4873" data-end="4885">On web01</h3>
@@ -248,8 +245,7 @@ snmpwalk -v2c -c SYS265 fw01
 <pre class="overflow-visible! px-0!" data-start="4963" data-end="5004"><div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary"><div class="sticky top-[calc(--spacing(9)+var(--header-height))] @w-xl/main:top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-bash"><span><span>snmpwalk -v2c -c SYS265 web01
 </span></span></code></div></div></pre>
 <hr data-start="5006" data-end="5009">
-<h3 data-start="5011" data-end="5032"><strong data-start="5015" data-end="5032">Deliverable 4</strong></h3>
-<p data-start="5033" data-end="5127">Screenshot showing the <strong data-start="5056" data-end="5066">SYS265</strong> community string visible in cleartext within tcpdump output.</p>
+<h3 data-start="5011" data-end="5032"><strong data-start="5015" data-end="5032">
 <hr data-start="5129" data-end="5132">
 <h2 data-start="5134" data-end="5167">Tech Journal – SNMP Reflection</h2>
 <h3 data-start="5169" data-end="5195">SNMP Community Strings</h3>
